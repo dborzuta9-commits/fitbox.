@@ -1,0 +1,3 @@
+# FitBox
+Darmowa PWA, bez API. Utwórz publiczne repozytorium GitHub, wgraj pliki z tego folderu do głównego katalogu, w Settings > Pages wybierz Deploy from a branch, main / root. Otwórz opublikowany adres w Safari na iPhone, wybierz Udostępnij > Dodaj do ekranu początkowego.
+Menu zmienia się lokalnie po otwarciu aplikacji od niedzieli (tydzień zaczyna się następnego dnia). Nie ma osobnego zadania serwerowego ani integracji Codex. Aby dodać przepisy, edytuj recipes.js i opublikuj zmiany. Dane wagi i odznaczenia pozostają w localStorage. Koszty są orientacyjne za zużyte ilości, nie za pełne opakowania; makro jest szacunkowe. Baza 17 przepisów, nie gwarantuje unikalności tygodni ani limitu białka. Nie ma powiadomień. Do lokalnego testu uruchom python -m http.server 8000.
