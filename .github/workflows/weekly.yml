@@ -1,1 +1,44 @@
+name: FitBox weekly
 
+"on":
+  workflow_dispatch: {}
+  schedule:
+    - cron: '15 4 * * 0'
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/weekly.yml'
+      - 'generate-week.cjs'
+      - 'app.js'
+      - 'recipes.js'
+      - 'prices.json'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: fitbox-weekly
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Generate and validate weekly plan
+        run: node generate-week.cjs
+      - name: Publish weekly plan
+        run: |
+          git config user.name 'FitBox bot'
+          git config user.email 'fitbox-bot@users.noreply.github.com'
+          git add weekly.json
+          if git diff --cached --quiet; then
+            echo "Plan unchanged"
+          else
+            git commit -m 'Weekly FitBox plan'
+            git push
+          fi
