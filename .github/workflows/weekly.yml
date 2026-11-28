@@ -1,1 +1,25 @@
+name: FitBox weekly
 
+"on":
+  workflow_dispatch: {}
+  schedule:
+    - cron: "15 4 * * 0"
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - run: node generate-week.cjs
+      - run: |
+          git config user.name "FitBox bot"
+          git config user.email "fitbox-bot@users.noreply.github.com"
+          git add weekly.json
+          git diff --cached --quiet || git commit -m "Weekly FitBox plan"
+          git push
