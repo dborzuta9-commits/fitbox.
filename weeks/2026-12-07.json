@@ -1,0 +1,72 @@
+{
+  "week": "2026-12-07",
+  "plan": [
+    [
+      5,
+      36,
+      64,
+      96
+    ],
+    [
+      2,
+      29,
+      53,
+      77
+    ],
+    [
+      9,
+      25,
+      58,
+      89
+    ],
+    [
+      16,
+      28,
+      54,
+      81
+    ],
+    [
+      15,
+      34,
+      71,
+      90
+    ],
+    [
+      7,
+      35,
+      61,
+      80
+    ]
+  ],
+  "families": [
+    "s:Kanapki z pastą z ciecierzycy",
+    "o:Kurczak z kasza i warzywami",
+    "k:Placki warzywne",
+    "d:Naleśnik deserowy",
+    "s:Placuszki twarogowe",
+    "o:Kurczak z ziemniakami i warzywami",
+    "k:Sałatka makaronowa",
+    "d:Deser jabłkowo-orzechowy",
+    "s:Placuszki",
+    "o:Kurczak z kaszą i brokułami",
+    "k:Pasta kanapkowa",
+    "d:Mini placuszki",
+    "s:Krem z owocami",
+    "o:Makaron ze szpinakiem",
+    "k:Sałatka jajeczna z ziemniakami",
+    "d:Ciepłe jabłko z kruszonką z patelni",
+    "s:Tosty francuskie",
+    "o:Kurczak z makaron i warzywami",
+    "k:Sałatka ziemniaczana",
+    "d:Deser warstwowy",
+    "s:Tosty francuskie z jabłkiem",
+    "o:Kurczak z ziemniaki i warzywami",
+    "k:Omlet",
+    "d:Mini naleśniki z jabłkiem i skyrem"
+  ],
+  "cost": 195.50000000000003,
+  "unique": true,
+  "prices": {},
+  "priceSource": "estimated",
+  "updated": "2026-12-04T05:27:52.930Z"
+}
