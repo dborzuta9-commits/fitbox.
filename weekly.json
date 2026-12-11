@@ -1,72 +1,72 @@
 {
-  "week": "2026-12-07",
+  "week": "2026-12-14",
   "plan": [
     [
-      5,
-      36,
-      64,
-      96
-    ],
-    [
       2,
-      29,
-      53,
-      77
+      47,
+      56,
+      95
     ],
     [
-      9,
-      25,
+      19,
+      38,
       58,
-      89
-    ],
-    [
-      16,
-      28,
-      54,
-      81
-    ],
-    [
-      15,
-      34,
-      71,
-      90
+      80
     ],
     [
       7,
-      35,
-      61,
-      80
+      26,
+      60,
+      91
+    ],
+    [
+      8,
+      28,
+      53,
+      89
+    ],
+    [
+      6,
+      45,
+      54,
+      88
+    ],
+    [
+      0,
+      48,
+      50,
+      77
     ]
   ],
   "families": [
-    "s:Kanapki z pastą z ciecierzycy",
-    "o:Kurczak z kasza i warzywami",
+    "s:Placuszki twarogowe",
+    "o:Kurczak z ziemniaki i warzywami",
+    "k:Placki ziemniaczano-marchewkowe z twarożkiem",
+    "d:Deser warstwowy",
+    "s:Placuszki",
+    "o:Kurczak z makaron i warzywami",
+    "k:Pasta kanapkowa",
+    "d:Mini naleśniki z jabłkiem i skyrem",
+    "s:Tosty francuskie z jabłkiem",
+    "o:Kurczak pieczarkowo-jogurtowy",
     "k:Placki warzywne",
     "d:Naleśnik deserowy",
-    "s:Placuszki twarogowe",
-    "o:Kurczak z ziemniakami i warzywami",
-    "k:Sałatka makaronowa",
-    "d:Deser jabłkowo-orzechowy",
-    "s:Placuszki",
-    "o:Kurczak z kaszą i brokułami",
-    "k:Pasta kanapkowa",
-    "d:Mini placuszki",
-    "s:Krem z owocami",
+    "s:Naleśniki",
     "o:Makaron ze szpinakiem",
+    "k:Sałatka makaronowa",
+    "d:Mini placuszki",
+    "s:Jajecznica ze szpinakiem",
+    "o:Kurczak z ryż i warzywami",
     "k:Sałatka jajeczna z ziemniakami",
-    "d:Ciepłe jabłko z kruszonką z patelni",
-    "s:Tosty francuskie",
-    "o:Kurczak z makaron i warzywami",
-    "k:Sałatka ziemniaczana",
-    "d:Deser warstwowy",
-    "s:Tosty francuskie z jabłkiem",
-    "o:Kurczak z ziemniaki i warzywami",
-    "k:Omlet",
-    "d:Mini naleśniki z jabłkiem i skyrem"
+    "d:Mus owocowy",
+    "s:Kanapki z jajkiem i twarogiem",
+    "o:Kurczak z kasza i warzywami",
+    "k:Sałatka z ciecierzycą",
+    "d:Deser jabłkowo-orzechowy"
   ],
-  "cost": 195.50000000000003,
+  "cost": 189.70000000000002,
   "unique": true,
   "prices": {},
   "priceSource": "estimated",
-  "updated": "2026-12-04T05:27:52.930Z"
+  "updated": "2026-12-11T05:56:33.919Z"
 }
