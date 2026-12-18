@@ -1,72 +1,72 @@
 {
-  "week": "2026-12-14",
+  "week": "2026-12-21",
   "plan": [
     [
-      2,
-      47,
-      56,
-      95
+      24,
+      32,
+      71,
+      77
     ],
     [
-      19,
-      38,
-      58,
-      80
+      2,
+      34,
+      65,
+      86
+    ],
+    [
+      5,
+      30,
+      60,
+      93
     ],
     [
       7,
-      26,
-      60,
-      91
+      48,
+      66,
+      80
+    ],
+    [
+      10,
+      31,
+      53,
+      81
     ],
     [
       8,
-      28,
-      53,
-      89
-    ],
-    [
-      6,
-      45,
+      25,
       54,
-      88
-    ],
-    [
-      0,
-      48,
-      50,
-      77
+      99
     ]
   ],
   "families": [
-    "s:Placuszki twarogowe",
-    "o:Kurczak z ziemniaki i warzywami",
-    "k:Placki ziemniaczano-marchewkowe z twarożkiem",
-    "d:Deser warstwowy",
     "s:Placuszki",
+    "o:Gulasz z indyka i ziemniaków",
+    "k:Sałatka ziemniaczana",
+    "d:Deser jabłkowo-orzechowy",
+    "s:Placuszki twarogowe",
     "o:Kurczak z makaron i warzywami",
+    "k:Omlet",
+    "d:Naleśnik deserowy",
+    "s:Kanapki z pastą z ciecierzycy",
+    "o:Indyk z kaszą i pieczarkami",
+    "k:Placki warzywne",
+    "d:Mus owocowy",
+    "s:Tosty francuskie z jabłkiem",
+    "o:Kurczak z kasza i warzywami",
     "k:Pasta kanapkowa",
     "d:Mini naleśniki z jabłkiem i skyrem",
-    "s:Tosty francuskie z jabłkiem",
-    "o:Kurczak pieczarkowo-jogurtowy",
-    "k:Placki warzywne",
-    "d:Naleśnik deserowy",
-    "s:Naleśniki",
-    "o:Makaron ze szpinakiem",
+    "s:Tosty francuskie",
+    "o:Kurczak w sosie pomidorowym",
     "k:Sałatka makaronowa",
-    "d:Mini placuszki",
-    "s:Jajecznica ze szpinakiem",
-    "o:Kurczak z ryż i warzywami",
+    "d:Ciepłe jabłko z kruszonką z patelni",
+    "s:Naleśniki",
+    "o:Kurczak z kaszą i brokułami",
     "k:Sałatka jajeczna z ziemniakami",
-    "d:Mus owocowy",
-    "s:Kanapki z jajkiem i twarogiem",
-    "o:Kurczak z kasza i warzywami",
-    "k:Sałatka z ciecierzycą",
-    "d:Deser jabłkowo-orzechowy"
+    "d:Mini placuszki"
   ],
-  "cost": 189.70000000000002,
+  "cost": 192.77000000000004,
   "unique": true,
   "prices": {},
   "priceSource": "estimated",
-  "updated": "2026-12-11T05:56:33.919Z"
+  "updated": "2026-12-18T04:58:25.283Z"
 }
