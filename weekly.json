@@ -1,72 +1,72 @@
 {
-  "week": "2026-12-21",
+  "week": "2026-12-28",
   "plan": [
     [
-      24,
-      32,
-      71,
-      77
-    ],
-    [
-      2,
-      34,
-      65,
+      9,
+      47,
+      54,
       86
     ],
     [
-      5,
-      30,
-      60,
-      93
+      8,
+      34,
+      66,
+      84
     ],
     [
-      7,
-      48,
-      66,
+      5,
+      25,
+      60,
       80
     ],
     [
-      10,
-      31,
+      6,
+      33,
       53,
-      81
+      78
     ],
     [
-      8,
-      25,
-      54,
-      99
+      0,
+      40,
+      67,
+      90
+    ],
+    [
+      2,
+      28,
+      56,
+      87
     ]
   ],
   "families": [
     "s:Placuszki",
-    "o:Gulasz z indyka i ziemniaków",
-    "k:Sałatka ziemniaczana",
-    "d:Deser jabłkowo-orzechowy",
-    "s:Placuszki twarogowe",
-    "o:Kurczak z makaron i warzywami",
-    "k:Omlet",
-    "d:Naleśnik deserowy",
-    "s:Kanapki z pastą z ciecierzycy",
-    "o:Indyk z kaszą i pieczarkami",
-    "k:Placki warzywne",
-    "d:Mus owocowy",
-    "s:Tosty francuskie z jabłkiem",
-    "o:Kurczak z kasza i warzywami",
-    "k:Pasta kanapkowa",
-    "d:Mini naleśniki z jabłkiem i skyrem",
-    "s:Tosty francuskie",
-    "o:Kurczak w sosie pomidorowym",
-    "k:Sałatka makaronowa",
-    "d:Ciepłe jabłko z kruszonką z patelni",
-    "s:Naleśniki",
-    "o:Kurczak z kaszą i brokułami",
+    "o:Kurczak z ziemniaki i warzywami",
     "k:Sałatka jajeczna z ziemniakami",
-    "d:Mini placuszki"
+    "d:Naleśnik deserowy",
+    "s:Naleśniki",
+    "o:Kurczak z makaron i warzywami",
+    "k:Pasta kanapkowa",
+    "d:Mini placuszki",
+    "s:Kanapki z pastą z ciecierzycy",
+    "o:Kurczak z kaszą i brokułami",
+    "k:Placki warzywne",
+    "d:Mini naleśniki z jabłkiem i skyrem",
+    "s:Jajecznica ze szpinakiem",
+    "o:Kurczak z ryż i warzywami",
+    "k:Sałatka makaronowa",
+    "d:Krem twarogowy z bananem",
+    "s:Kanapki z jajkiem i twarogiem",
+    "o:Kurczak z kasza i warzywami",
+    "k:Sałatka ziemniaczana",
+    "d:Deser warstwowy",
+    "s:Placuszki twarogowe",
+    "o:Makaron ze szpinakiem",
+    "k:Placki ziemniaczano-marchewkowe z twarożkiem",
+    "d:Krem kakaowy"
   ],
-  "cost": 192.77000000000004,
+  "cost": 191.14000000000001,
   "unique": true,
   "prices": {},
   "priceSource": "estimated",
-  "updated": "2026-12-18T04:58:25.283Z"
+  "updated": "2026-12-25T05:08:08.411Z"
 }
